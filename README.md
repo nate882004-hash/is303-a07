@@ -1,6 +1,6 @@
 # Steam Game Market Scraper
 
-This is my IS 303 capstone project. I wanted to do something more interesting than a random practice dataset, so I built a pipeline around Steam sale listings. Since I like games and marketplace-type data, this felt like a better fit for me.
+This is my IS 303 capstone project. I wanted to do something more interesting than a random practice dataset, so I built a pipeline around Steam sale listings!
 
 The project scrapes public Steam sale search pages, stores the game data in a SQLite database with Peewee, analyzes the data with Pandas, and makes a chart with matplotlib.
 
@@ -10,7 +10,7 @@ Which Steam sale listings seem like the best deals based on price, discount perc
 
 ## Why I Chose This
 
-I chose Steam because it connects more to stuff I actually care about. A lot of games are constantly on sale, but a big discount does not always mean it is actually a good deal. I wanted to compare sale price, discount percentage, and review data to see what patterns showed up.
+A lot of games are constantly on sale, but a big discount does not always mean it is actually a good deal. I wanted to compare sale price, discount percentage, and review data to see what patterns showed up. I think python is super helpful for parsing data to make informed buying decisions.
 
 ## Files in This Repo
 
